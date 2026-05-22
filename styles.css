@@ -1,0 +1,41 @@
+body{
+    color: #323B49;
+    box-shadow: 0px 0px 20px #ffffff;
+    background: #EDEBDA;
+    border-radius: 70px;
+    margin: 60px;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+h1{
+    padding: 20px;
+    margin: 20px;
+}
+
+a{
+    color: #323B49
+}
+
+a:hover{
+    color: #EDEBDA;
+}
+
+button{
+    display: block;
+    margin: auto;
+    height: 40px;
+    background: #7CA34F;
+}
+
+img{
+    margin: 20px;
+    width: 150px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 20px black;
+    
+
+}
+
+
+
